@@ -14,7 +14,7 @@ app.js          language switch, theme, mobile menu, scroll reveal, the fill-car
 privacy.html    privacy policy (KA + EN)
 terms.html      terms of use (KA + EN)
 support.html    support: contacts, quick fixes, cancelling and refunds (ka, en via app.js)
-saagentoebi.html  agency page, served at /saagentoebi (nginx.conf); "პროგრამა მაკლერებისთვის" (ka, en via app.js)
+saagentoebi.html  agency page, served at /saagentoebi (nginx.conf); "პროგრამა რეალტორებისთვის" (ka, en via app.js). Wording: რეალტორი / უძრავი ქონების აგენტი, not the slang მაკლერი (Nika, 2026-12-22)
 404.html        not-found page (noindex)
 assets/img/     the "How it works" screenshots and og.png, the 1200x630 link-preview card
 favicon.svg  robots.txt  sitemap.xml
