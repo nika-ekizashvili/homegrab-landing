@@ -176,7 +176,7 @@
   var TITLES = {
     home: ["განცხადების გადატანა და კოპირება ss.ge ⇄ myhome.ge | HomeGrab",
            "Cross-post listings between SS.ge and MyHome.ge | HomeGrab"],
-    agency: ["პროგრამა მაკლერებისთვის და სააგენტოებისთვის: ss.ge ⇄ myhome.ge | HomeGrab",
+    agency: ["პროგრამა რეალტორებისა და სააგენტოებისთვის: ss.ge ⇄ myhome.ge | HomeGrab",
              "Software for agents and agencies: ss.ge ⇄ myhome.ge | HomeGrab"],
     support: ["კონტაქტი — HomeGrab", "Contact — HomeGrab"],
     privacy: ["კონფიდენციალურობის პოლიტიკა — HomeGrab", "Privacy policy — HomeGrab"],
