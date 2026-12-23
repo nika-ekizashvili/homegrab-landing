@@ -687,3 +687,20 @@ html[lang="en"] .lang-ka, html:not([lang="en"]) .lang-en { display: none; }
   background: var(--surface-inset); border: 1px solid var(--border);
   border-radius: 999px; padding: var(--sp-1) var(--sp-3); color: var(--text-muted);
 }
+
+/* --- Cookie consent (analytics.js) ----------------------------------------- */
+.consent {
+  position: fixed; z-index: 60; left: 16px; right: 16px; bottom: 16px;
+  max-width: 460px; padding: 18px; border-radius: 16px;
+  background: var(--surface-raised); border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow);
+}
+#analytics, #analytics-en { scroll-margin-top: 84px; }
+.consent:focus { outline: none; }
+.consent-text { margin: 0 0 14px; font-size: 14px; line-height: 1.55; color: var(--text-muted); }
+.consent-more { text-decoration: underline; white-space: nowrap; }
+.consent-btns { display: flex; gap: 10px; }
+.consent-btns .btn { flex: 1; padding: 10px 14px; font-size: 15px; }
+.ftr-btn { border: 0; padding: 0; background: none; color: var(--text-muted); cursor: pointer; }
+.ftr-btn:hover { color: var(--text); }
+@media print { .consent { display: none; } }

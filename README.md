@@ -1,7 +1,8 @@
 # HomeGrab landing page
 
 Static site for [homegrab.ge](https://homegrab.ge/). Plain HTML,
-CSS and JavaScript — **no build step, no dependencies, no CDN scripts.** Deploys
+CSS and JavaScript — **no build step, no dependencies, no CDN scripts** (except
+Google Analytics, loaded by `analytics.js` after the visitor agrees). Deploys
 on push to `main` (usectl machine `private-itswhatever`), and the host serves
 everything the `Dockerfile` copies: never commit anything private here (the design
 export `Landing Page Design Ideas/` is git-ignored for that reason — its `uploads/`
@@ -11,7 +12,8 @@ holds internal docs).
 index.html      the page
 styles.css      design tokens + all components (also styles privacy.html / terms.html / 404.html)
 app.js          language switch, theme, mobile menu, scroll reveal, the fill-card animation
-privacy.html    privacy policy (KA + EN)
+analytics.js    cookie banner, Google Analytics (G-TZ8LNT1YGP) after consent, install / agency sign-up click events; homegrab.ge only
+privacy.html    privacy policy (KA + EN); §12 describes analytics.js
 terms.html      terms of use (KA + EN)
 support.html    support: contacts, quick fixes, cancelling and refunds (ka, en via app.js)
 saagentoebi.html  agency page, served at /saagentoebi (nginx.conf); "პროგრამა რეალტორებისთვის" (ka, en via app.js). Wording: რეალტორი / უძრავი ქონების აგენტი, not the slang მაკლერი (Nika, 2026-12-22)
@@ -21,9 +23,8 @@ favicon.svg  robots.txt  sitemap.xml
 Dockerfile  nginx.conf  .dockerignore   how the server is built (see "Server")
 ```
 
-**Cloudflare caches static files for 4 hours.** Whenever `styles.css` or `app.js`
-changes, bump the `?v=N` on their tags (`styles.css` in every page, `app.js` in
-every page); a new image gets a new file name. Don't open a new `?v=` on the
+**Cloudflare caches static files for 4 hours.** Whenever `styles.css`, `app.js`
+or `analytics.js` changes, bump the `?v=N` on its tag in every page; a new image gets a new file name. Don't open a new `?v=` on the
 live site before the new files are actually served: Cloudflare caches whatever it
 gets first under that URL, a 404 or the OLD file. usectl reports a deploy "live"
 about 16 minutes before the container switches (2026-10-21), so wait until a page
